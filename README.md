@@ -43,6 +43,10 @@ The `screenshots/` folder shows workflow results for the weekly tasks, including
 
 KNIME Analytics Platform · CSV data · classification, clustering and regression nodes · cross-validation and model scoring
 
+## Languages
+
+The workflows were built in KNIME, a visual tool where nodes are connected instead of writing code, so this repository has no programming language. The language bar on GitHub therefore shows CSV, the format of the datasets in `data/`.
+
 ## How to run
 
 1. Install [KNIME Analytics Platform](https://www.knime.com/downloads).
